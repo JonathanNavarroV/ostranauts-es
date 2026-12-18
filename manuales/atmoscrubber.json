@@ -1,0 +1,35 @@
+{
+  "origen": "images/manuals/CO2 AtmoScrubber User Guide/000.png",
+  "bloques": [
+    {"borrar": [[126, 150, 262, 166], [156, 543, 497, 569], [1161, 660, 1466, 686], [1163, 763, 1402, 789],
+                [1163, 822, 1441, 848], [1158, 858, 1436, 880], [1162, 920, 1422, 977], [156, 969, 360, 999],
+                [156, 1065, 361, 1094], [161, 1107, 545, 1155], [928, 1081, 1464, 1107], [640, 1925, 1381, 1945]],
+     "relleno": [255, 255, 255]},
+
+    {"texto": "VISTA ESQUEMÁTICA", "pos": [129, 149], "max_ancho": 400,
+     "fuente": "verdana.ttf", "tam": 13, "interlineado": 16, "color": [0, 0, 0]},
+    {"texto": "MARCA SEMIÓTICA DE CO₂", "pos": [159, 538], "max_ancho": 570,
+     "fuente": "verdana.ttf", "tam": 27, "interlineado": 33, "color": [0, 0, 0]},
+    {"texto": "ENTRADA DE ATMÓSFERA", "pos": [1164, 655], "max_ancho": 370,
+     "fuente": "verdana.ttf", "tam": 27, "interlineado": 33, "color": [0, 0, 0]},
+    {"texto": "PANTALLA DEL SISTEMA", "pos": [1166, 758], "max_ancho": 370,
+     "fuente": "verdana.ttf", "tam": 27, "interlineado": 33, "color": [0, 0, 0]},
+    {"texto": "CONTROLES DEL SISTEMA", "pos": [1166, 817], "max_ancho": 370,
+     "fuente": "verdana.ttf", "tam": 27, "interlineado": 33, "color": [0, 0, 0]},
+    {"texto": "DESATORNILLAR para ENLACE DE DATOS", "pos": [1161, 855], "max_ancho": 375,
+     "fuente": "verdana.ttf", "tam": 21, "interlineado": 26, "color": [0, 0, 0]},
+    {"texto": "CAJÓN DEL\nCARTUCHO FILTRANTE", "pos": [1165, 915], "max_ancho": 370,
+     "fuente": "verdana.ttf", "tam": 27, "interlineado": 32, "color": [0, 0, 0]},
+    {"texto": "SALIDA DE CO₂", "pos": [368, 964], "alinear": "derecha", "max_ancho": 300,
+     "fuente": "verdana.ttf", "tam": 27, "interlineado": 33, "color": [0, 0, 0]},
+    {"texto": "CARTUCHO DE CO₂", "pos": [368, 1060], "alinear": "derecha", "max_ancho": 300,
+     "fuente": "verdana.ttf", "tam": 27, "interlineado": 33, "color": [0, 0, 0]},
+    {"texto": "ASEGÚRATE DE TENER UN CARTUCHO\nADECUADO INSTALADO DURANTE EL USO", "pos": [164, 1104], "max_ancho": 560,
+     "fuente": "verdana.ttf", "tam": 21, "interlineado": 27, "color": [0, 0, 0]},
+    {"texto": "SALIDA DE ATMÓSFERA “DEPURADA”", "pos": [1540, 1076], "alinear": "derecha", "max_ancho": 610,
+     "fuente": "verdana.ttf", "tam": 27, "interlineado": 33, "color": [0, 0, 0]},
+    {"texto": "KANG no se hace responsable por la falta de mantenimiento ni por el uso incorrecto de esta unidad de filtración de CO₂",
+     "pos": [1378, 1924], "alinear": "derecha", "max_ancho": 1000,
+     "fuente": "verdana.ttf", "tam": 14, "interlineado": 18, "color": [0, 0, 0]}
+  ]
+}

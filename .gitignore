@@ -1,0 +1,16 @@
+﻿__pycache__/
+*.pyc
+dist/
+
+
+# Catálogo en inglés: se regenera con scripts/extraer.py (texto del juego, no se versiona)
+catalogo/en/
+
+# Lotes y respuestas temporales del proceso de traducción
+trabajo/
+
+# Planos generados por el planificador de naves (contienen datos de la partida)
+planificador/planos/
+
+# Portada del Workshop: captura del juego (no se versiona)
+publicacion/*.png

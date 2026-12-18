@@ -1,0 +1,536 @@
+{
+  "ads": {
+    "strDesc": {
+      "veces": 27,
+      "ejemplo": [
+        "She's Everything To You\nDalisay is the Dream Girl you can have - Experience One ",
+        "她将是你的一切\n黛莉西是你可以拥有的梦中情人：你将与黛莉西在杭州宫的露台花园之上"
+      ]
+    }
+  },
+  "attackmodes/coAttacks": {
+    "strNameFriendly": {
+      "veces": 96,
+      "ejemplo": [
+        "angle grinder",
+        "角磨机"
+      ]
+    }
+  },
+  "careers": {
+    "strNameFriendly": {
+      "veces": 12,
+      "ejemplo": [
+        "Early Life: OKLG",
+        "在K腿站的早年生活"
+      ]
+    }
+  },
+  "conditions": {
+    "strDesc": {
+      "veces": 2387,
+      "ejemplo": [
+        "Not yet revealed.",
+        "尚未揭示。"
+      ]
+    },
+    "strNameFriendly": {
+      "veces": 2166,
+      "ejemplo": [
+        "???",
+        "？？"
+      ]
+    }
+  },
+  "conditions_simple": {
+    "aValues[]": {
+      "veces": 2533,
+      "ejemplo": [
+        "[us] [is] allowed to select English as a starting language.",
+        "[us] 可选英语作为起始语言。"
+      ]
+    }
+  },
+  "condowners": {
+    "strNameFriendly": {
+      "veces": 1084,
+      "ejemplo": [
+        "Regolith",
+        "表层土"
+      ]
+    },
+    "strNameShort": {
+      "veces": 1051,
+      "ejemplo": [
+        "Sink",
+        "水槽"
+      ]
+    },
+    "strDesc": {
+      "veces": 827,
+      "ejemplo": [
+        "A mainstay in off-world construction projects, Beydat drones are tireless labore",
+        "贝达特无人机是地外建筑项目的支柱，它们是不知疲倦的劳动者，能够进行精确的操作，还"
+      ]
+    }
+  },
+  "context": {
+    "strTitle": {
+      "veces": 5,
+      "ejemplo": [
+        "Fixer",
+        "中间人"
+      ]
+    },
+    "strMainText": {
+      "veces": 5,
+      "ejemplo": [
+        "Convince The Fixer to give you access to the black market.",
+        "说服中间人允许你进行黑市交易。"
+      ]
+    }
+  },
+  "cooverlays": {
+    "strNameFriendly": {
+      "veces": 1186,
+      "ejemplo": [
+        "Turbo Air Pump (Damaged)",
+        "涡轮气泵（损坏）"
+      ]
+    },
+    "strDesc": {
+      "veces": 398,
+      "ejemplo": [
+        "The Sokol T Series gas pump, commonly found on ships as part of the life support",
+        "一个索科尔T系列气泵，通常作为生命维持系统的一部分出现在飞船上。可以从任何封闭的"
+      ]
+    },
+    "strNameShort": {
+      "veces": 179,
+      "ejemplo": [
+        "Admin Textbook",
+        "管理课本"
+      ]
+    }
+  },
+  "guipropmaps": {
+    "dictGUIPropMap[]": {
+      "veces": 108,
+      "ejemplo": [
+        "Air Pump",
+        "气泵"
+      ]
+    }
+  },
+  "headlines": {
+    "strDesc": {
+      "veces": 43,
+      "ejemplo": [
+        "Tharsis' first 'subscraper' opened for business today at a ribbon-cutting ceremo",
+        "今天，在南线市区举行的剪彩仪式上，塔尔斯首家“地下大厦”正式开业。大厦的独特设计"
+      ]
+    }
+  },
+  "homeworlds": {
+    "strColonyName": {
+      "veces": 21,
+      "ejemplo": [
+        "Port Mojave, Ceres",
+        "莫哈维港，谷神星"
+      ]
+    }
+  },
+  "info": {
+    "strArticleBody": {
+      "veces": 68,
+      "ejemplo": [
+        "Welcome to the Ostraka. This is a directory of Ostranauts game knowledge to help",
+        "欢迎使用奥斯特拉卡典籍。本目录收录《奥斯特拉船员》游戏知识，助你掌握游戏要领。\n"
+      ]
+    },
+    "strArticleTitle": {
+      "veces": 67,
+      "ejemplo": [
+        "Tutorial Companion",
+        "教程同伴"
+      ]
+    }
+  },
+  "installables": {
+    "strTooltip": {
+      "veces": 2106,
+      "ejemplo": [
+        "Installs item.",
+        "安装物品。"
+      ]
+    }
+  },
+  "interaction_overrides": {
+    "aOverrideValues[]": {
+      "veces": 87,
+      "ejemplo": [
+        "strTitle|Boop",
+        "strTitle|嘀嘀"
+      ]
+    }
+  },
+  "interactions": {
+    "strDesc": {
+      "veces": 5575,
+      "ejemplo": [
+        "[us] [adds] connection to [them]",
+        "[us] 与 [them] 建立连接。"
+      ]
+    },
+    "strTitle": {
+      "veces": 4498,
+      "ejemplo": [
+        "AddConnection",
+        "增加连接"
+      ]
+    },
+    "strTooltip": {
+      "veces": 453,
+      "ejemplo": [
+        "Reduces target's condition until it is damaged or destroyed.",
+        "降低目标状态值，直到其损坏或摧毁。"
+      ]
+    }
+  },
+  "jobitems": {
+    "strFriendlyName": {
+      "veces": 12,
+      "ejemplo": [
+        "a bottle of Bismertnaya Red Label",
+        "一瓶比斯梅特纳亚红标"
+      ]
+    }
+  },
+  "ledgerdefs": {
+    "strDesc": {
+      "veces": 151,
+      "ejemplo": [
+        "AyoSec Fine (Public Disorder)",
+        "阿尤安保罚款（扰乱公共秩序）"
+      ]
+    }
+  },
+  "manpages": {
+    "aValues[]": {
+      "veces": 7,
+      "ejemplo": [
+        "Basics",
+        "基础"
+      ]
+    }
+  },
+  "market/CoCollections": {
+    "strFriendlyName": {
+      "veces": 26,
+      "ejemplo": [
+        "Consumer Goods",
+        "消费品"
+      ]
+    }
+  },
+  "market/Production": {
+    "strFriendlyDescription": {
+      "veces": 239,
+      "ejemplo": [
+        "Produces spacesuits from textiles and electronics",
+        "生产太空服，消耗纺织品和电子产品"
+      ]
+    }
+  },
+  "names_first": {
+    "aValues[]": {
+      "veces": 608,
+      "ejemplo": [
+        "Aaliyah",
+        "阿丽雅"
+      ]
+    }
+  },
+  "names_full": {
+    "aValues[]": {
+      "veces": 5,
+      "ejemplo": [
+        "Maximilian|Tremblay",
+        "马克西米利安|特朗布莱"
+      ]
+    }
+  },
+  "names_last": {
+    "aValues[]": {
+      "veces": 1020,
+      "ejemplo": [
+        "ABBOTT",
+        "阿博特"
+      ]
+    }
+  },
+  "names_robots": {
+    "aValues[]": {
+      "veces": 24,
+      "ejemplo": [
+        "HAL 0.009",
+        "哈尔 0.009"
+      ]
+    }
+  },
+  "names_ship": {
+    "aValues[]": {
+      "veces": 350,
+      "ejemplo": [
+        "The Proxima Horizon",
+        "抵近视界线"
+      ]
+    }
+  },
+  "names_ship_adjectives": {
+    "aValues[]": {
+      "veces": 76,
+      "ejemplo": [
+        "Acid",
+        "酸性"
+      ]
+    }
+  },
+  "names_ship_nouns": {
+    "aValues[]": {
+      "veces": 105,
+      "ejemplo": [
+        "Adventure",
+        "冒险"
+      ]
+    }
+  },
+  "pda_apps": {
+    "strFriendlyName": {
+      "veces": 20,
+      "ejemplo": [
+        "HOME",
+        "主页"
+      ]
+    }
+  },
+  "pledges": {
+    "strNameFriendly": {
+      "veces": 146,
+      "ejemplo": [
+        "Autotask restore",
+        "恢复自动任务"
+      ]
+    }
+  },
+  "plot_beat_overrides": {
+    "aOverrideTriggerIAValues[]": {
+      "veces": 41,
+      "ejemplo": [
+        "strDesc|[them] [messages] [us], asking for a boop of [3rd].",
+        "strDesc|[them] 联系了 [us] ，请对方嘀嘀一下 [3rd] 。"
+      ]
+    }
+  },
+  "plots": {
+    "strNameFriendly": {
+      "veces": 40,
+      "ejemplo": [
+        "Photo Request",
+        "拍照请求"
+      ]
+    }
+  },
+  "racing/leagues": {
+    "strNameFriendly": {
+      "veces": 5,
+      "ejemplo": [
+        "Trials",
+        "入门"
+      ]
+    },
+    "strDescription": {
+      "veces": 5,
+      "ejemplo": [
+        "Short entry level league that showcases each track type",
+        "短程入门级联赛，展示每个赛道类型"
+      ]
+    },
+    "strRequirementDescription": {
+      "veces": 5,
+      "ejemplo": [
+        "No license required",
+        "无需许可"
+      ]
+    }
+  },
+  "racing/tracks": {
+    "strNameFriendly": {
+      "veces": 8,
+      "ejemplo": [
+        "Track Type: Circuit",
+        "赛道类型：圈"
+      ]
+    },
+    "strDescription": {
+      "veces": 6,
+      "ejemplo": [
+        "A small oval shaped circuit. Finish 2 full laps, by crossing the start/finish wa",
+        "小的椭圆形赛道。需飞完2圈，通过起/终路径点来完成比赛。一定要带上足够的燃料！"
+      ]
+    }
+  },
+  "rooms": {
+    "strNameFriendly": {
+      "veces": 18,
+      "ejemplo": [
+        "Reactor room",
+        "反应堆室"
+      ]
+    }
+  },
+  "ships": {
+    "designation": {
+      "veces": 150,
+      "ejemplo": [
+        "Freighter",
+        "货船"
+      ]
+    },
+    "model": {
+      "veces": 132,
+      "ejemplo": [
+        "CR-43 Indie Retrofit",
+        "CR-43独立改装"
+      ]
+    },
+    "make": {
+      "veces": 122,
+      "ejemplo": [
+        "Ryokka",
+        "荣卡"
+      ]
+    },
+    "description": {
+      "veces": 101,
+      "ejemplo": [
+        "Built during the colony rush, this enormous reactor-powered freighter has abunda",
+        "这艘巨大的反应堆动力货轮建造于殖民热潮时期，有足够的舱面空间用于运输，还有两个舱"
+      ]
+    },
+    "publicName": {
+      "veces": 26,
+      "ejemplo": [
+        "OKLG ATC1",
+        "K腿站 空管1"
+      ]
+    },
+    "origin": {
+      "veces": 23,
+      "ejemplo": [
+        "K-Leg",
+        "K腿站"
+      ]
+    }
+  },
+  "slots": {
+    "strNameFriendly": {
+      "veces": 107,
+      "ejemplo": [
+        "Lower Left Arm",
+        "左小臂"
+      ]
+    }
+  },
+  "star_systems": {
+    "aSpawnStations[].strPublicName": {
+      "veces": 48,
+      "ejemplo": [
+        "Qincheng Station",
+        "秦城站"
+      ]
+    },
+    "aFactions[].strNameFriendly": {
+      "veces": 35,
+      "ejemplo": [
+        "Belt Pirates",
+        "带域海盗"
+      ]
+    }
+  },
+  "strings": {
+    "aValues[]": {
+      "veces": 1254,
+      "ejemplo": [
+        "Commercial Break:\n",
+        "广告时间：\n"
+      ]
+    }
+  },
+  "tips": {
+    "strBody": {
+      "veces": 21,
+      "ejemplo": [
+        "\nOstranauts takes place in 2079, after an ablation cascade rendered Earth's orbi",
+        "设定片段：\n\nOstranauts的游戏内时间开始于2079年，此时的地球已被绕"
+      ]
+    }
+  },
+  "transit": {
+    "aConnections[].strLabelNameOptional": {
+      "veces": 118,
+      "ejemplo": [
+        "Private Residence",
+        "私人住宅"
+      ]
+    }
+  },
+  "tsv/output/stakes/conditions": {
+    "strNameFriendly": {
+      "veces": 11,
+      "ejemplo": [
+        "Fail Cooldown",
+        "失败冷却"
+      ]
+    },
+    "strDesc": {
+      "veces": 11,
+      "ejemplo": [
+        "[us] tried to STKMedHeist and can't try it again yet.",
+        "[us] 尝试过进行STKMedHeist，现在还不能再次尝试。"
+      ]
+    }
+  },
+  "tsv/output/stakes/contexts": {
+    "strTitle": {
+      "veces": 4,
+      "ejemplo": [
+        "Convince Friend",
+        "说服友方"
+      ]
+    },
+    "strMainText": {
+      "veces": 4,
+      "ejemplo": [
+        "Convince them to abandon their course of action.",
+        "说服对方放弃当前行动方案。"
+      ]
+    }
+  },
+  "tsv/output/stakes/interactions": {
+    "strTitle": {
+      "veces": 206,
+      "ejemplo": [
+        "Convince to Abandon Plan",
+        "说服放弃计划"
+      ]
+    },
+    "strDesc": {
+      "veces": 205,
+      "ejemplo": [
+        "[us] asks [them] to hear them out before going through with such a risky plan. ",
+        "[us] 要求 [them] 在执行如此高风险计划前先听取意见。"
+      ]
+    }
+  }
+}

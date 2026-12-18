@@ -1,0 +1,95 @@
+{
+  "_ayuda": "Términos fijos del glosario para revisar_glosario.py: si el inglés calza con 'en', el español debe calzar con 'es' (expresiones regulares, sin distinguir mayúsculas).",
+  "terminos": [
+    {
+      "en": "\\bsalvag",
+      "es": "desgua|chatarr|recuper"
+    },
+    {
+      "en": "\\bEarth\\b",
+      "es": "Tierra"
+    },
+    {
+      "en": "\\bMars\\b",
+      "es": "Marte"
+    },
+    {
+      "en": "\\bMartian",
+      "es": "marcian"
+    },
+    {
+      "en": "\\bJupiter\\b",
+      "es": "Júpiter"
+    },
+    {
+      "en": "\\bGanymede\\b",
+      "es": "Ganímedes"
+    },
+    {
+      "en": "\\bTitan\\b",
+      "es": "Titán"
+    },
+    {
+      "en": "\\bVenusian",
+      "es": "venusin"
+    },
+    {
+      "en": "\\bMariner\\b",
+      "es": "Marinero"
+    },
+    {
+      "en": "Galilean Confederacy",
+      "es": "Confederación Galileana"
+    },
+    {
+      "en": "\\bairlocks?\\b",
+      "es": "esclusa"
+    },
+    {
+      "en": "\\bkiosks?\\b",
+      "es": "quiosco"
+    },
+    {
+      "en": "arrest warrant",
+      "es": "orden(es)? de arresto"
+    },
+    {
+      "en": "shore leave",
+      "es": "permiso en tierra"
+    },
+    {
+      "en": "fusion reactor",
+      "es": "reactor(es)? de fusión"
+    },
+    {
+      "en": "\\bcrew\\b",
+      "es": "tripulaci|tripulante"
+    },
+    {
+      "en": "torch[ -]drive",
+      "es": "impulsor(es)? de antorcha"
+    },
+    {
+      "en": "^Cooler\\b",
+      "es": "^Enfriador"
+    }
+  ],
+  "_ayuda_prohibidas": "Expresiones que no deben aparecer en español neutro latinoamericano (revisar_glosario.py las informa).",
+  "prohibidas": [
+    "\\bcog(e|es|en|er|emos|ido|ió|iste)\\b",
+    "\\bvosotr[oa]s\\b",
+    "\\b(estáis|tenéis|sois|podéis|habéis)\\b",
+    "\\bvuestr[oa]s?\\b",
+    "\\bordenador(es)?\\b",
+    "\\bcoches?\\b",
+    "(?<!que )\\b[Vv]ale[,.!?]",
+    "\\bchaval\\w*",
+    "\\bguay\\b",
+    "\\bgilipollas\\b",
+    "\\bjoder\\b",
+    "\\bzumo\\b",
+    "\\bcurr(o|ar)\\b",
+    "\\bpill(ar|ado|amos|a|an)\\b",
+    "\\b[Ff]arol\\w*"
+  ]
+}

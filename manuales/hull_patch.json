@@ -1,0 +1,35 @@
+{
+  "origen": "images/manuals/Holden Patch by Halvorson/000.png",
+  "bloques": [
+    {"borrar": [94, 95, 1460, 160], "relleno": [255, 255, 255], "texto": "<b>El </b><bi>Holden Patch </bi><b>™</b>", "pos": [95, 90],
+     "fuentes": {"normal": "segoeuib.ttf", "b": "segoeuib.ttf", "bi": "segoeuiz.ttf"}, "tam": 58, "interlineado": 70,
+     "max_ancho": 1300, "color": [255, 0, 0]},
+    {"borrar": [94, 176, 291, 206], "relleno": [255, 255, 255], "texto": "<bi>de Halvorson</bi>", "pos": [96, 170],
+     "fuentes": {"normal": "segoeuiz.ttf", "bi": "segoeuiz.ttf"}, "tam": 28, "interlineado": 34, "max_ancho": 194, "color": [255, 0, 0]},
+
+    {"borrar": [[90, 248, 1495, 808], [90, 948, 1495, 1228], [90, 1374, 1495, 1572], [90, 1716, 1495, 1956]],
+     "paleta": [[204, 0, 0], [209, 24, 24], [215, 50, 50], [221, 83, 83], [228, 122, 122]]},
+
+    {"texto": "El <bi>Holden Patch™</bi> <i>de Halvorson</i> es un sistema de parches de poliepóxido de grado industrial y curado rápido para crear sellos herméticos en el casco de tu nave. Nuestros kits estándar incluyen todo lo necesario para restaurar rápidamente pisos, paredes y otras superficies dañadas, y mantener la presión en compartimentos comprometidos.\n\nEl <bi>Holden Patch™</bi> <i>de Halvorson</i> es un emplasto de nailon semiflexible rodeado de un polímero epoxi termoestable patentado de tres componentes, que cubre las brechas del casco y crea un sello hermético que sigue siendo seguro en el espacio hasta por cinco años.\n\nPara aplicar el <bi>Holden Patch™</bi> <i>de Halvorson</i>, coloca el emplasto de nailon sobre la brecha del casco y fíjalo con los imanes temporales. Una vez colocado, tira de los cordones de los cuatro bordes para liberar el compuesto de poliepóxido. Presiona a lo largo del borde exterior del parche para mezclar los tres componentes, que se endurecen en treinta segundos. A los dos minutos, el parche estará totalmente curado y seguro en el espacio.",
+     "ajustar": true, "pos": [93, 250], "max_ancho": 1395, "max_alto": 590,
+     "fuentes": {"normal": "segoeui.ttf", "i": "segoeuii.ttf", "bi": "segoeuiz.ttf"}, "tam": 30, "interlineado": 40, "color": [255, 255, 255]},
+
+    {"borrar": [95, 848, 1462, 902], "relleno": [255, 255, 255], "texto": "Para el desguace", "pos": [1455, 838], "alinear": "derecha",
+     "fuente": "segoeuib.ttf", "tam": 54, "interlineado": 60, "max_ancho": 1300, "color": [255, 0, 0]},
+    {"texto": "Al acercarte a un trozo de chatarra espacial, la pregunta siempre es la misma: ¿cuántos agujeros tiene y cuánto tardaré en repararlos? Lo que empieza como un simple proyecto paralelo se convierte de pronto en una segunda carrera, mientras pasas horas soldando pisos, paredes y techos lo bastante herméticos para mantener el ambiente. El <bi>Holden Patch™</bi> <i>de Halvorson</i> ofrece una solución rápida: resuelve en minutos un trabajo de parcheo que de otro modo llevaría horas. Si encuentras un compartimento que pierde presión por una brecha en el casco, aplica el parche, mezcla el compuesto sellador y estarás a salvo en un instante.",
+     "ajustar": true, "pos": [93, 948], "max_ancho": 1395, "max_alto": 310,
+     "fuentes": {"normal": "segoeui.ttf", "i": "segoeuii.ttf", "bi": "segoeuiz.ttf"}, "tam": 30, "interlineado": 40, "color": [255, 255, 255]},
+
+    {"borrar": [95, 1271, 1468, 1325], "relleno": [255, 255, 255], "texto": "Para carreras", "pos": [1460, 1261], "alinear": "derecha",
+     "fuente": "segoeuib.ttf", "tam": 54, "interlineado": 60, "max_ancho": 1300, "color": [255, 0, 0]},
+    {"texto": "Imagina que estás en la última vuelta de un circuito, rodeando un asteroide a alta G, y rozas la roca y dañas el casco. De pronto, una carrera fácil de ganar se vuelve una causa perdida mientras tú y tu tripulación corren al centro de la nave para soldar chapa nueva. Con el <bi>Holden Patch™</bi> <i>de Halvorson</i>, se acabaron los días de calentar metal en plena carrera. Solo pega el parche, tira de los cordones y mira cómo tus rivales se ahogan con tu estela.",
+     "ajustar": true, "pos": [93, 1374], "max_ancho": 1395, "max_alto": 232,
+     "fuentes": {"normal": "segoeui.ttf", "i": "segoeuii.ttf", "bi": "segoeuiz.ttf"}, "tam": 30, "interlineado": 40, "color": [255, 255, 255]},
+
+    {"borrar": [95, 1614, 1455, 1668], "relleno": [255, 255, 255], "texto": "Para viajes largos", "pos": [1448, 1604], "alinear": "derecha",
+     "fuente": "segoeuib.ttf", "tam": 54, "interlineado": 60, "max_ancho": 1300, "color": [255, 0, 0]},
+    {"texto": "Prepararse para un viaje interplanetario es una cuestión de recursos. ¿Cuánto puedes llevar y qué puedes dejar atrás? Antes, los viajeros de larga distancia tenían que cargar pesados pisos, paredes y techos de repuesto en cada travesía por el vacío. El <bi>Holden Patch™</bi> <i>de Halvorson</i> es liviano, apilable y se conserva durante décadas. La próxima vez que traces un rumbo desde los planetas interiores hacia el Cinturón y más allá, lleva una pila de <bi>Holden Patches™</bi> <i>de Halvorson</i> y viaja tranquilo durante el largo trayecto.",
+     "ajustar": true, "pos": [93, 1717], "max_ancho": 1395, "max_alto": 300,
+     "fuentes": {"normal": "segoeui.ttf", "i": "segoeuii.ttf", "bi": "segoeuiz.ttf"}, "tam": 30, "interlineado": 40, "color": [255, 255, 255]}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "conditions/conditions.json::StatGasMolSmoke::strNameFriendly": "Humo",
+  "conditions_simple/conditions_simple.json::Simple Conditions::aValues[IsOpen]#1": "Abierto",
+  "conditions_simple/conditions_simple.json::Simple Conditions::aValues[IsScrap]#1": "Chatarra",
+  "strings/strings.json::Game Strings::aValues[GUI_MTT_GAS_Smoke]#1": "Humo",
+  "strings/strings.json::Game Strings::aValues[GUI_STAT_SLEEP]#1": "Sueño"
+}

@@ -1,0 +1,527 @@
+{
+  "total": {
+    "textos": 29434,
+    "unicos": 19335,
+    "palabras": 322694,
+    "palabras_unicos": 253592,
+    "caracteres": 1956055,
+    "caracteres_unicos": 1520148
+  },
+  "marcas": {
+    "corchetes": {
+      "textos_unicos": 5438,
+      "distintas": 528,
+      "mas_comunes": [
+        [
+          "[us]",
+          5153
+        ],
+        [
+          "[is]",
+          1709
+        ],
+        [
+          "[them]",
+          1522
+        ],
+        [
+          "[has]",
+          794
+        ],
+        [
+          "[us-pos]",
+          339
+        ],
+        [
+          "[3rd]",
+          312
+        ],
+        [
+          "[us-subj]",
+          293
+        ],
+        [
+          "[them-pos]",
+          247
+        ],
+        [
+          "[says]",
+          220
+        ],
+        [
+          "[asks]",
+          185
+        ],
+        [
+          "[them-subj]",
+          117
+        ],
+        [
+          "[3rd-pos]",
+          100
+        ],
+        [
+          "[us-obj]",
+          92
+        ],
+        [
+          "[tells]",
+          79
+        ],
+        [
+          "[gains]",
+          77
+        ],
+        [
+          "[hasn't]",
+          57
+        ],
+        [
+          "[finds]",
+          54
+        ],
+        [
+          "[feels]",
+          47
+        ],
+        [
+          "[notes]",
+          46
+        ],
+        [
+          "[attempts]",
+          45
+        ],
+        [
+          "[doesn't]",
+          44
+        ],
+        [
+          "[contact]",
+          41
+        ],
+        [
+          "[them-obj]",
+          40
+        ],
+        [
+          "[them-regID]",
+          34
+        ],
+        [
+          "[decides]",
+          32
+        ]
+      ]
+    },
+    "etiquetas": {
+      "textos_unicos": 269,
+      "distintas": 39,
+      "mas_comunes": [
+        [
+          "<b>",
+          352
+        ],
+        [
+          "</b>",
+          352
+        ],
+        [
+          "</i>",
+          167
+        ],
+        [
+          "<i>",
+          165
+        ],
+        [
+          "</color>",
+          46
+        ],
+        [
+          "<color=#AA2200>",
+          18
+        ],
+        [
+          "</size>",
+          17
+        ],
+        [
+          "<size=85%>",
+          11
+        ],
+        [
+          "<color=yellow>",
+          11
+        ],
+        [
+          "<align=\"center\">",
+          7
+        ],
+        [
+          "</align>",
+          5
+        ],
+        [
+          "<size=60%>",
+          5
+        ],
+        [
+          "</mark>",
+          5
+        ],
+        [
+          "<size=20>",
+          4
+        ],
+        [
+          "<color=\"black\">",
+          4
+        ],
+        [
+          "<alpha=#00>",
+          4
+        ],
+        [
+          "</alpha>",
+          4
+        ],
+        [
+          "<color=#FFCC00>",
+          3
+        ],
+        [
+          "<color=#4AFFB2>",
+          2
+        ],
+        [
+          "<color=#FF0000>",
+          2
+        ],
+        [
+          "<color=#D63900FF>",
+          2
+        ],
+        [
+          "<mark=#ff0000ff>",
+          2
+        ],
+        [
+          "<color=black>",
+          1
+        ],
+        [
+          "<size=16>",
+          1
+        ],
+        [
+          "<color=#F33F2E>",
+          1
+        ]
+      ]
+    },
+    "llaves": {
+      "textos_unicos": 0,
+      "distintas": 0,
+      "mas_comunes": []
+    },
+    "printf": {
+      "textos_unicos": 0,
+      "distintas": 0,
+      "mas_comunes": []
+    },
+    "saltos": {
+      "textos_unicos": 1289,
+      "distintas": 1,
+      "mas_comunes": [
+        [
+          "\n",
+          7302
+        ]
+      ]
+    },
+    "textos_unicos_con_marcas": 5692
+  },
+  "largo_en_palabras_unicos": {
+    "1": 1452,
+    "2-5": 9052,
+    "6-20": 6828,
+    "21-60": 1178,
+    "61-200": 672,
+    ">200": 153
+  },
+  "por_carpeta": {
+    "ads": {
+      "textos": 27,
+      "unicos": 27,
+      "palabras": 555,
+      "palabras_unicos": 555,
+      "caracteres": 3193,
+      "caracteres_unicos": 3193
+    },
+    "attackmodes/coAttacks": {
+      "textos": 97,
+      "unicos": 72,
+      "palabras": 204,
+      "palabras_unicos": 154,
+      "caracteres": 1290,
+      "caracteres_unicos": 942
+    },
+    "careers": {
+      "textos": 12,
+      "unicos": 12,
+      "palabras": 16,
+      "palabras_unicos": 16,
+      "caracteres": 129,
+      "caracteres_unicos": 129
+    },
+    "conditions": {
+      "textos": 4623,
+      "unicos": 4061,
+      "palabras": 25328,
+      "palabras_unicos": 22295,
+      "caracteres": 165490,
+      "caracteres_unicos": 145298
+    },
+    "conditions_simple": {
+      "textos": 2872,
+      "unicos": 2774,
+      "palabras": 12914,
+      "palabras_unicos": 12521,
+      "caracteres": 78822,
+      "caracteres_unicos": 76657
+    },
+    "condowners": {
+      "textos": 3088,
+      "unicos": 1765,
+      "palabras": 30842,
+      "palabras_unicos": 15963,
+      "caracteres": 198255,
+      "caracteres_unicos": 102386
+    },
+    "context": {
+      "textos": 10,
+      "unicos": 10,
+      "palabras": 61,
+      "palabras_unicos": 61,
+      "caracteres": 327,
+      "caracteres_unicos": 327
+    },
+    "cooverlays": {
+      "textos": 1964,
+      "unicos": 1403,
+      "palabras": 19798,
+      "palabras_unicos": 10380,
+      "caracteres": 129265,
+      "caracteres_unicos": 67627
+    },
+    "guipropmaps": {
+      "textos": 121,
+      "unicos": 87,
+      "palabras": 285,
+      "palabras_unicos": 210,
+      "caracteres": 1865,
+      "caracteres_unicos": 1381
+    },
+    "headlines": {
+      "textos": 43,
+      "unicos": 43,
+      "palabras": 3050,
+      "palabras_unicos": 3050,
+      "caracteres": 18936,
+      "caracteres_unicos": 18936
+    },
+    "info": {
+      "textos": 135,
+      "unicos": 117,
+      "palabras": 4893,
+      "palabras_unicos": 4825,
+      "caracteres": 28085,
+      "caracteres_unicos": 27631
+    },
+    "installables": {
+      "textos": 2172,
+      "unicos": 7,
+      "palabras": 10769,
+      "palabras_unicos": 43,
+      "caracteres": 72514,
+      "caracteres_unicos": 271
+    },
+    "interaction_overrides": {
+      "textos": 87,
+      "unicos": 71,
+      "palabras": 778,
+      "palabras_unicos": 635,
+      "caracteres": 4698,
+      "caracteres_unicos": 3870
+    },
+    "interactions": {
+      "textos": 11160,
+      "unicos": 7025,
+      "palabras": 196755,
+      "palabras_unicos": 170255,
+      "caracteres": 1151556,
+      "caracteres_unicos": 993481
+    },
+    "jobitems": {
+      "textos": 12,
+      "unicos": 12,
+      "palabras": 59,
+      "palabras_unicos": 59,
+      "caracteres": 343,
+      "caracteres_unicos": 343
+    },
+    "ledgerdefs": {
+      "textos": 153,
+      "unicos": 111,
+      "palabras": 719,
+      "palabras_unicos": 572,
+      "caracteres": 5144,
+      "caracteres_unicos": 4084
+    },
+    "manpages": {
+      "textos": 7,
+      "unicos": 7,
+      "palabras": 30,
+      "palabras_unicos": 30,
+      "caracteres": 220,
+      "caracteres_unicos": 220
+    },
+    "market/CoCollections": {
+      "textos": 28,
+      "unicos": 28,
+      "palabras": 39,
+      "palabras_unicos": 39,
+      "caracteres": 255,
+      "caracteres_unicos": 255
+    },
+    "market/Production": {
+      "textos": 239,
+      "unicos": 203,
+      "palabras": 1148,
+      "palabras_unicos": 993,
+      "caracteres": 7334,
+      "caracteres_unicos": 6246
+    },
+    "pda_apps": {
+      "textos": 20,
+      "unicos": 20,
+      "palabras": 24,
+      "palabras_unicos": 24,
+      "caracteres": 118,
+      "caracteres_unicos": 118
+    },
+    "pledges": {
+      "textos": 146,
+      "unicos": 47,
+      "palabras": 236,
+      "palabras_unicos": 82,
+      "caracteres": 1504,
+      "caracteres_unicos": 573
+    },
+    "plot_beat_overrides": {
+      "textos": 49,
+      "unicos": 39,
+      "palabras": 843,
+      "palabras_unicos": 815,
+      "caracteres": 4898,
+      "caracteres_unicos": 4747
+    },
+    "plots": {
+      "textos": 177,
+      "unicos": 105,
+      "palabras": 1021,
+      "palabras_unicos": 738,
+      "caracteres": 6295,
+      "caracteres_unicos": 4446
+    },
+    "racing/leagues": {
+      "textos": 15,
+      "unicos": 13,
+      "palabras": 71,
+      "palabras_unicos": 60,
+      "caracteres": 441,
+      "caracteres_unicos": 374
+    },
+    "racing/tracks": {
+      "textos": 14,
+      "unicos": 14,
+      "palabras": 128,
+      "palabras_unicos": 128,
+      "caracteres": 691,
+      "caracteres_unicos": 691
+    },
+    "rooms": {
+      "textos": 18,
+      "unicos": 18,
+      "palabras": 38,
+      "palabras_unicos": 38,
+      "caracteres": 256,
+      "caracteres_unicos": 256
+    },
+    "slots": {
+      "textos": 107,
+      "unicos": 88,
+      "palabras": 305,
+      "palabras_unicos": 262,
+      "caracteres": 1723,
+      "caracteres_unicos": 1485
+    },
+    "star_systems": {
+      "textos": 168,
+      "unicos": 35,
+      "palabras": 439,
+      "palabras_unicos": 84,
+      "caracteres": 2720,
+      "caracteres_unicos": 564
+    },
+    "strings": {
+      "textos": 1270,
+      "unicos": 1155,
+      "palabras": 7534,
+      "palabras_unicos": 6919,
+      "caracteres": 46659,
+      "caracteres_unicos": 42721
+    },
+    "tips": {
+      "textos": 23,
+      "unicos": 23,
+      "palabras": 1049,
+      "palabras_unicos": 1049,
+      "caracteres": 6601,
+      "caracteres_unicos": 6601
+    },
+    "transit": {
+      "textos": 128,
+      "unicos": 38,
+      "palabras": 333,
+      "palabras_unicos": 108,
+      "caracteres": 2324,
+      "caracteres_unicos": 775
+    },
+    "tsv/output/stakes/conditions": {
+      "textos": 30,
+      "unicos": 18,
+      "palabras": 202,
+      "palabras_unicos": 130,
+      "caracteres": 1136,
+      "caracteres_unicos": 749
+    },
+    "tsv/output/stakes/contexts": {
+      "textos": 8,
+      "unicos": 3,
+      "palabras": 46,
+      "palabras_unicos": 21,
+      "caracteres": 268,
+      "caracteres_unicos": 119
+    },
+    "tsv/output/stakes/interactions": {
+      "textos": 411,
+      "unicos": 279,
+      "palabras": 2182,
+      "palabras_unicos": 1537,
+      "caracteres": 12700,
+      "caracteres_unicos": 9153
+    }
+  }
+}

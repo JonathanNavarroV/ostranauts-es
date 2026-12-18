@@ -1,0 +1,46 @@
+{
+  "origen": "images/manuals/Basic Controls/000.png",
+  "bloques": [
+    {"borrar": [199, 77, 1377, 344], "texto": "Controles básicos\nde Ostranauts.", "pos": [791, 62], "alinear": "centro",
+     "fuente": "ariblk.ttf", "tam": 128, "interlineado": 150, "max_ancho": 1300, "color": [245, 246, 241]},
+
+    {"borrar": [25, 499, 109, 533], "texto": "Ayuda.", "pos": [22, 494],
+     "fuente": "verdana.ttf", "tam": 34, "interlineado": 45, "max_ancho": 112, "color": [219, 224, 232]},
+    {"borrar": [21, 593, 134, 672], "texto": "Ver\nmetas.", "pos": [22, 588],
+     "fuente": "verdana.ttf", "tam": 34, "interlineado": 45, "max_ancho": 135, "color": [219, 224, 232]},
+    {"borrar": [22, 718, 216, 835], "texto": "Reglas,\nturnos y\ntareas.", "pos": [22, 713],
+     "fuente": "verdana.ttf", "tam": 34, "interlineado": 45, "max_ancho": 200, "color": [219, 224, 232]},
+    {"borrar": [22, 922, 236, 1001], "texto": "Ver capas\nde vista.", "pos": [22, 917],
+     "fuente": "verdana.ttf", "tam": 34, "interlineado": 45, "max_ancho": 215, "color": [219, 224, 232]},
+    {"borrar": [[24, 1072, 282, 1205], [24, 1205, 331, 1245]], "texto": "Encargar\nconstrucción,\nreparaciones y\notras tareas.", "pos": [24, 1067],
+     "fuente": "verdana.ttf", "tam": 34, "interlineado": 45, "max_ancho": 290, "color": [219, 224, 232]},
+
+    {"borrar": [1370, 714, 1564, 831], "texto": "Info del\nobjeto bajo\nel cursor.", "pos": [1368, 709],
+     "fuente": "verdana.ttf", "tam": 34, "interlineado": 45, "max_ancho": 205, "color": [219, 224, 232]},
+    {"borrar": [1088, 1228, 1334, 1307], "texto": "Seleccionar\nobjeto. Ir\nal punto.", "pos": [1088, 1172],
+     "fuente": "verdana.ttf", "tam": 34, "interlineado": 45, "max_ancho": 280, "color": [219, 224, 232]},
+    {"borrar": [1412, 1257, 1566, 1463], "texto": "Abre el\nmenú\ncontextual\ndel objeto o\ntripulante.", "pos": [1362, 1252],
+     "fuente": "verdana.ttf", "tam": 34, "interlineado": 45, "max_ancho": 212, "color": [219, 224, 232]},
+    {"borrar": [743, 1289, 942, 1413], "texto": "Ralentizar y\nacelerar\nel tiempo.", "pos": [743, 1284],
+     "fuente": "verdana.ttf", "tam": 34, "interlineado": 45, "max_ancho": 300, "color": [219, 224, 232]},
+
+    {"borrar": [28, 1364, 250, 1525], "texto": "Abre el menú\ndel juego.\nSale de otras\npantallas.", "pos": [28, 1359],
+     "fuente": "verdana.ttf", "tam": 34, "interlineado": 45, "max_ancho": 300, "color": [219, 224, 232]},
+    {"borrar": [348, 1380, 515, 1497], "texto": "Abre/cierra\nel inventario.", "pos": [348, 1375],
+     "fuente": "verdana.ttf", "tam": 34, "interlineado": 45, "max_ancho": 370, "color": [219, 224, 232]},
+    {"borrar": [561, 1525, 784, 1550], "texto": "Pausa el tiempo.", "pos": [561, 1516],
+     "fuente": "verdana.ttf", "tam": 34, "interlineado": 45, "max_ancho": 345, "color": [219, 224, 232]},
+    {"borrar": [1053, 1443, 1228, 1568], "lados": ["izquierda", "derecha", "arriba"], "texto": "Centra la\ncámara en\nel jugador.", "pos": [1053, 1430],
+     "fuente": "verdana.ttf", "tam": 34, "interlineado": 45, "max_ancho": 230, "color": [219, 224, 232]},
+    {"borrar": [321, 1703, 559, 1825], "texto": "Mueve la cámara.\nManiobra la\nnave.", "pos": [321, 1698],
+     "fuente": "verdana.ttf", "tam": 34, "interlineado": 45, "max_ancho": 440, "color": [219, 224, 232]},
+    {"borrar": [1008, 1726, 1135, 1846], "texto": "Acercar o\nalejar la\ncámara.", "pos": [1008, 1721],
+     "fuente": "verdana.ttf", "tam": 34, "interlineado": 45, "max_ancho": 165, "color": [219, 224, 232]},
+    {"borrar": [21, 1870, 914, 1898], "texto": "Nota: las teclas pueden variar si el usuario las cambió.", "pos": [21, 1863],
+     "fuente": "verdana.ttf", "tam": 34, "interlineado": 45, "max_ancho": 1150, "color": [219, 224, 232]},
+
+    {"borrar": [0, 1910, 1581, 2047], "relleno": [245, 246, 241], "ajustar": true, "pos": [5, 1914],
+     "fuente": "arialbd.ttf", "tam": 14, "interlineado": 16, "max_ancho": 1570, "max_alto": 132, "color": [0, 0, 0],
+     "texto": "RST fue fundada en 2027 por Renbao Semiconductor Fabrication al final del auge de las fábricas de chips de los años 20. Su objetivo era explorar arquitecturas de computación alternativas ante el creciente costo de los procesos litográficos. Mientras diseñaba pruebas para un sistema en desarrollo, Lai Ying Ho, entonces ingeniera júnior, creó la interfaz de prioridad predictiva como herramienta para su propio trabajo, alimentándola con datos de vigilancia tomados de sí misma. Pronto sus compañeros también la usaban. Según algunos relatos, un gerente desconocido malinterpretó el origen de la interfaz y amenazó con despedir a todo el piso por espionaje corporativo. Cuando los directivos vieron que la interfaz podía ser un éxito masivo, la integraron en sus dispositivos insignia de nueva generación. El primer gran lanzamiento de RST, el teléfono Gongshi ('Fórmula'), superó a la competencia y fijó los estándares de usabilidad y rendimiento de la industria. RST pronto se expandió a campos tan dispares del software y el hardware como la inteligencia artificial, la computación en la nube, los datos de alta velocidad, la criptografía, la cibernética y la tecnología vestible. En 2050, Renbao Semiconductor Fabrication se reestructuró para reorientar su misión, pasó a llamarse 'Renbao' y encargó a RST centrarse en la electrónica de consumo. Renbao fue uno de los principales inversores en la construcción de Suzhou Orbital y hoy monopoliza el 6 % de su superficie interior."}
+  ]
+}

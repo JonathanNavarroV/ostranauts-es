@@ -1,0 +1,29 @@
+{
+  "origen": "images/manuals/Ogiso's Register Work Safety Poster/000.png",
+  "bloques": [
+    {"borrar": [93, 95, 1378, 148], "relleno": [74, 134, 232], "texto": "SEGURIDAD Y SALUD LABORAL:", "pos": [95, 88],
+     "fuente": "GOTHIC.TTF", "tam": 54, "interlineado": 60, "max_ancho": 1280, "color": [255, 255, 255]},
+    {"borrar": [93, 157, 1462, 208], "relleno": [74, 134, 232], "texto": "¡TIENES DERECHO A UNA INDEMNIZACIÓN!", "pos": [95, 151],
+     "fuente": "GOTHIC.TTF", "tam": 54, "interlineado": 60, "max_ancho": 1360, "color": [255, 255, 255]},
+
+    {"borrar": [136, 272, 1505, 1520], "relleno": [207, 226, 243],
+     "pos": [195, 286], "x_resto": 187, "max_ancho": 1310, "max_alto": 1250, "separacion": 50,
+     "fuentes": {"normal": "GOTHIC.TTF", "b": "GOTHICB.TTF"}, "tam": 31, "interlineado": 43, "color": [0, 0, 0],
+     "caja_numero": {"x": 141, "ancho": 43, "alto": 37, "dy": -3, "color": [74, 134, 232], "color_texto": [255, 255, 255],
+                     "fuente": "GOTHIC.TTF", "tam": 27, "dx": 3, "dy_texto": 3},
+     "items": [
+       "¡Tienes <c=#ff9800><b>DERECHO</b></c> a aire limpio y abundante! Las naves cubiertas por Ogiso’s Register deben mantener en todo momento el O2 de las cabinas herméticas por encima de <b>20kPa</b>. Además, el CO2 no debe superar <b>1kPa</b>. Si tu empleador está racionando de menos recursos ambientales vitales, podrías tener derecho a reclamar una indemnización.",
+       "¡Tienes <c=#ff9800><b>DERECHO</b></c> a un entorno de trabajo cómodo y templado! Las normas de Ogiso’s Register establecen que las cabinas herméticas deben mantenerse siempre entre <b>290</b> y <b>300</b> grados Kelvin. Si tu empleador tiene una póliza superior a Solo Pérdida Total (TLO) y se niega a instalar calefacción o refrigeración adecuadas en tu nave o estación, presenta de inmediato un reclamo ante el Departamento de Reclamaciones de Ogiso’s Register.",
+       "¡Tienes <c=#ff9800><b>DERECHO</b></c> a un descanso! Los horarios de los empleados con traje presurizado o EVA deben incluir regresos periódicos a una cabina totalmente presurizada donde se pueda renovar el ambiente de los sistemas del traje. Las normas de Ogiso’s Register establecen que el O2 de los sistemas del traje debe mantenerse por encima de <b>20kPa</b> y el CO2 por debajo de <b>1kPa</b>. Si tu empleador te exige largas jornadas en traje presurizado sin descansos, contacta al departamento de Activos Humanos de Ogiso’s Register.",
+       "¡Tienes <c=#ff9800><b>DERECHO</b></c> a que tus compañeros cumplan las normas! Si ves que un colega ignora a propósito alguna de las normas anteriores, presenta un informe al Departamento de Cumplimiento de Ogiso’s Register. Si no recibes respuesta en dos semanas, eleva tu reclamo a la Oficina de Seguridad de Ogiso’s Register.",
+       "¡Tienes <c=#ff9800><b>DERECHO</b></c> a esta información! Tu empleador debe colocar este aviso en un lugar muy visible de tu lugar de trabajo. Si no está publicado, presenta una queja ante el Departamento de Divulgación de Ogiso’s Register."
+     ]},
+
+    {"borrar": [495, 1726, 1090, 1762], "relleno": [207, 226, 243], "texto": "Canal de haz dirigido: 1215.MSZH.087.89B",
+     "pos": [791, 1722], "alinear": "centro", "fuente": "GOTHIC.TTF", "tam": 31, "interlineado": 40, "max_ancho": 1000, "color": [0, 0, 0]},
+    {"borrar": [140, 1842, 1450, 1902], "relleno": [207, 226, 243],
+     "texto": "<bi>Ogiso’s Register: <c=#ff9900>Cada</> contrato cumplido, <c=#ff9900>cada</> deuda cobrada</>",
+     "pos": [791, 1840], "alinear": "centro", "fuentes": {"normal": "GOTHIC.TTF", "bi": "GOTHICBI.TTF"},
+     "tam": 46, "interlineado": 56, "max_ancho": 1420, "color": [0, 0, 0]}
+  ]
+}

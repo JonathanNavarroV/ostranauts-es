@@ -1,0 +1,36 @@
+OSTRANAUTS EN ESPAÑOL - COMPLEMENTO DE INTERFAZ
+================================================
+
+Este complemento traduce los textos que vienen escritos dentro del programa del
+juego y que un mod normal no puede cambiar: el menú de pausa, el menú
+principal, los objetivos del tutorial, los rótulos de los paneles, partes del
+registro de eventos y algunas etiquetas (datos de la nave, etc.).
+
+Requiere el mod "Ostranauts en español" del Workshop para todo lo demás
+(búscalo en el Workshop de Ostranauts por su nombre).
+
+Usa dos herramientas libres y conocidas para juegos de Unity:
+  - BepInEx 5 (https://github.com/BepInEx/BepInEx), licencia LGPL-2.1
+  - XUnity.AutoTranslator (https://github.com/bbepis/XUnity.AutoTranslator), licencia MIT
+configuradas sin ningún traductor en línea: solo usan nuestras traducciones.
+
+INSTALAR
+  1. Descomprime este zip en cualquier carpeta.
+  2. Haz doble clic en instalar.bat. Busca el juego solo; si no lo encuentra,
+     te pide la carpeta donde está Ostranauts.exe.
+  3. Abre el juego desde Steam como siempre.
+
+DESINSTALAR
+  Haz doble clic en desinstalar.bat.
+
+NOTAS
+  - No modifica ningún archivo original del juego: solo agrega archivos.
+  - Si Steam "verifica la integridad" del juego, el complemento sigue ahí.
+  - Si una actualización del juego cambia textos, puede que algunos vuelvan a
+    salir en inglés hasta que actualicemos el complemento.
+  - Para actualizarlo, descarga la versión nueva y vuelve a ejecutar
+    instalar.bat: reemplaza los archivos anteriores.
+
+DESCARGAS Y REPORTES
+  Versión más reciente: https://github.com/JonathanNavarroV/ostranauts-es/releases/latest
+  ¿Algo sale en inglés o se ve mal? https://github.com/JonathanNavarroV/ostranauts-es/issues

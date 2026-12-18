@@ -1,0 +1,4 @@
+{
+  "_ayuda": "Textos exactos que se dejan en inglés porque el juego los usa como valores internos (lotes.py los copia tal cual a la memoria).",
+  "textos": ["STARTING"]
+}
