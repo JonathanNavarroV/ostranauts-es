@@ -22,7 +22,7 @@ CARPETA_MOD = rutas.DIST / rutas.NOMBRE_MOD
 URL_PROYECTO = "https://github.com/JonathanNavarroV/ostranauts-es"
 # El juego asigna el ID al subir el mod por primera vez (Menú principal > MODS > UPLOAD). Hay que
 # anotarlo aquí: sin él, la siguiente subida crearía otro artículo en el Workshop en vez de actualizarlo.
-ID_WORKSHOP = ""
+ID_WORKSHOP = "3858443968"
 # El juego usa preview.png de la carpeta del mod como portada del Workshop. Es una captura del juego,
 # así que no se versiona.
 PORTADA = rutas.RAIZ / "publicacion" / "preview.png"

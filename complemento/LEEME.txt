@@ -7,7 +7,7 @@ principal, los objetivos del tutorial, los rótulos de los paneles, partes del
 registro de eventos y algunas etiquetas (datos de la nave, etc.).
 
 Requiere el mod "Ostranauts en español" del Workshop para todo lo demás
-(búscalo en el Workshop de Ostranauts por su nombre).
+(https://steamcommunity.com/sharedfiles/filedetails/?id=3858443968).
 
 Usa dos herramientas libres y conocidas para juegos de Unity:
   - BepInEx 5 (https://github.com/BepInEx/BepInEx), licencia LGPL-2.1

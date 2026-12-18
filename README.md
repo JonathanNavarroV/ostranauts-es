@@ -7,7 +7,7 @@ Traducción de [Ostranauts](https://store.steampowered.com/app/1022980/Ostranaut
 La traducción tiene dos partes:
 
 1. **El mod** (Steam Workshop): traduce los datos del juego, como acciones, objetos, conversaciones, noticias,
-   trabajos, condiciones y manuales. Búscalo en el Workshop de Ostranauts como «Ostranauts en español» y suscríbete.
+   trabajos, condiciones y manuales. [Suscríbete en el Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3858443968).
    Después actívalo en Menú principal > MODS y reinicia el juego.
 2. **El complemento de interfaz** (opcional): traduce lo que viene escrito dentro del programa del juego y que un mod
    no puede cambiar, como el menú principal, el de pausa, los rótulos de los paneles y partes del registro de eventos.
