@@ -12,8 +12,9 @@ La traducción tiene dos partes:
 2. **El complemento de interfaz** (opcional): traduce lo que viene escrito dentro del programa del juego y que un mod
    no puede cambiar, como el menú principal, el de pausa, los rótulos de los paneles y partes del registro de eventos.
    Descarga el zip de la [última versión](../../releases/latest), descomprímelo y ejecuta `instalar.bat`.
-   Usa [BepInEx 5](https://github.com/BepInEx/BepInEx) y [XUnity.AutoTranslator](https://github.com/bbepis/XUnity.AutoTranslator),
-   sin traductores en línea. Para quitarlo, ejecuta `desinstalar.bat`.
+   No tienes que instalar nada más: el zip trae todo y no se conecta a internet. Para quitarlo, ejecuta `desinstalar.bat`.
+   (Por dentro usa [BepInEx](https://github.com/BepInEx/BepInEx) y [XUnity.AutoTranslator](https://github.com/bbepis/XUnity.AutoTranslator),
+   dos herramientas libres para traducir juegos.)
 
 ¿Ves un texto en inglés o una traducción que suena mal? Abre un [reporte](../../issues) con una captura.
 
