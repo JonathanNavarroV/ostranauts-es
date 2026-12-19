@@ -18,6 +18,12 @@ La traducción tiene dos partes:
 
 ¿Ves un texto en inglés o una traducción que suena mal? Abre un [reporte](../../issues) con una captura.
 
+### Así se ve
+
+<img width="49%" alt="Menú principal" src="https://github.com/user-attachments/assets/198d5817-ca98-4316-aa11-bc99190ef3c1" /> <img width="49%" alt="Currículum de la creación de personaje" src="https://github.com/user-attachments/assets/5447aec1-c8a3-4704-ae4f-4f013b84e42e" />
+<img width="49%" alt="Compra y venta en un quiosco" src="https://github.com/user-attachments/assets/e9cf369c-37b6-4cc0-a9bc-43ed1ecdd945" /> <img width="49%" alt="Noticias en una televisión de la estación" src="https://github.com/user-attachments/assets/babab257-3c98-40f4-8095-461c5615fc3f" />
+<img width="49%" alt="Ficha del tripulante y objetivos" src="https://github.com/user-attachments/assets/3c361ad4-cfe5-416c-a57d-c6ba657654e6" /> <img width="49%" alt="Consola de órdenes" src="https://github.com/user-attachments/assets/53494ba9-70c5-4bd3-aabf-7fca5bc3aa36" />
+
 ## Cómo se hace
 
 Los textos se extraen de los datos actuales del juego y se traducen una sola vez gracias a una memoria de traducción.
