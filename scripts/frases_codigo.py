@@ -3,6 +3,9 @@
 - Ficha de un tripulante (GUITooltip.SetTooltipCrew): "Nombre, <b>Captain</b>, <b>Active Shift:</b> Work".
 - Motivo de una tarea fallida (Interaction.FailReasons y WorkManager): "Last attempt by Nombre" y
   "<motivos> Missing item: Is X. Item present but, Not Enough: Y".
+- Contactos nuevos al elegir carrera (Interaction.ApplyEffects): "New Padre: Nombre, Carrera from Colonia."
+- Pantalla de carga (StarSystem.Init): "Spawning Station: VLA00".
+- Avance rápido (GUIFFWD.GetCollisionInfo): "Checking flight path... DANGER: Nave (ID) will collide with X in T".
 Las etiquetas sueltas de la ficha ("<b>Current:</b>", "none"…) están en catalogo/es/interfaz.json.
 """
 import itertools
@@ -53,5 +56,21 @@ def reglas_fallos():
     return lineas
 
 
+def reglas_sueltas():
+    return [
+        # "New" se omite: "Nuevo"/"Nueva" dependería del parentesco, que ya llega traducido.
+        _regla(r"^New (?<r>[^:]+): (?<n>[^,]+), (?<c>.+?) from (?<h>.+)$", "${r}: ${n}, ${c} de ${h}"),
+        _regla(r"^Spawning Station: (?<s>.+)$", "Cargando estación: ${s}"),
+        _regla(r"^Checking flight path\.\.\. DANGER: (?<n>.+?) \((?<id>[^)]+)\) will collide with (?<x>.+?) in (?<t>.+)$",
+               "Verificando trayectoria de vuelo... PELIGRO: ${n} (${id}) chocará con ${x} en ${t}"),
+        _regla(r"^Checking flight path\.\.\. DANGER: Atmospheric Entry with (?<x>.+?) in (?<t>.+)$",
+               "Verificando trayectoria de vuelo... PELIGRO: entrada atmosférica en ${x} en ${t}"),
+        _regla(r"^Checking flight path\.\.\. DANGER: Collision predicted with (?<x>.+?) in (?<t>.+)$",
+               "Verificando trayectoria de vuelo... PELIGRO: colisión prevista con ${x} en ${t}"),
+        _regla(r"^Checking flight path\.\.\.ALL CLEAR: Closest approach to (?<x>.+?) at (?<d>.+)$",
+               "Verificando trayectoria de vuelo... DESPEJADO: máxima aproximación a ${x} a ${d}"),
+    ]
+
+
 def reglas():
-    return reglas_ficha() + reglas_fallos()
+    return reglas_ficha() + reglas_fallos() + reglas_sueltas()

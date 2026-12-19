@@ -14,16 +14,26 @@ IMAGENES = rutas.DATOS_JUEGO.parent / "images"
 FUENTES = Path(r"C:\Windows\Fonts")
 SOBREMUESTREO = 8
 
-# zona: interior del botón donde está el texto (sin el marco). Cada botón tiene su versión
-# presionada (…In.png) con el texto corrido; la zona sirve para ambas.
+# Bahnschrift (DIN condensada, viene con Windows 10+) se parece a la letra original de los botones.
+DIN = ("bahnschrift.ttf", "SemiBold Condensed")
+
+# caja: dónde va el texto nuevo. Los botones están en perspectiva: las letras siguen verticales, pero
+# la línea baja `pendiente` px por cada píxel hacia la derecha; `arriba` es el borde superior a la
+# izquierda (None: el de las letras originales). Los tres botones grandes comparten forma; medido a ojo
+# en CONTINUE y OPTIONS, porque la detección de letras también recoge brillos del botón.
+# En la versión presionada (…In.png) el texto original está corrido 3 px a la derecha y 1 hacia arriba.
+PRESIONADO = (3, -1)
+CAJA_GRANDE = dict(x0=12, x1=72, arriba=26, alto=15, pendiente=0.09)
+
+# zona: interior del botón donde está el texto original (sin el marco). Cada botón tiene su versión
+# presionada (…In.png) con el texto corrido; zona y caja sirven para ambas.
 BOTONES = {
-    "GUIBtnNew": dict(texto="NUEVA", fuente="ARIALNB.TTF", zona=(7, 15, 77, 52)),
-    "GUIBtnOptions": dict(texto="OPCIONES", fuente="ARIALNB.TTF", zona=(7, 15, 77, 52)),
-    "GUIBtnContinue": dict(texto="CONTINUAR", fuente="ARIALNB.TTF", zona=(7, 15, 77, 52)),
-    "GUIBtnCredits": dict(texto="CRÉDITOS", fuente="ARIALNBI.TTF", zona=(15, 11, 68, 29)),
+    "GUIBtnNew": dict(texto="NUEVA", fuente=DIN, zona=(7, 15, 77, 52), caja=CAJA_GRANDE),
+    "GUIBtnOptions": dict(texto="OPCIONES", fuente=DIN, zona=(7, 15, 77, 52), caja=CAJA_GRANDE),
+    "GUIBtnContinue": dict(texto="CONTINUAR", fuente=DIN, zona=(7, 15, 77, 52), caja=CAJA_GRANDE),
+    "GUIBtnCredits": dict(texto="CRÉDITOS", fuente=("ARIALNBI.TTF", None), zona=(15, 11, 68, 29),
+                          caja=dict(x0=17, x1=66, arriba=None, alto=None, pendiente=0.04)),
 }
-INCLINACION = -2.5  # los botones están en perspectiva: el texto baja un poco hacia la derecha
-MARGEN_LETRAS = 2
 
 
 def _luminancia(pixel):
@@ -81,35 +91,47 @@ def _rellenar(imagen, mascara):
         pendientes -= resueltos.keys()
 
 
-def _escribir(imagen, caja, texto, fuente_archivo, color):
+def _fuente(fuente, tam):
+    archivo, variante = fuente
+    f = ImageFont.truetype(str(FUENTES / archivo), tam)
+    if variante:
+        f.set_variation_by_name(variante)
+    return f
+
+
+def _escribir(imagen, caja, texto, fuente, color, pendiente):
+    """Escribe el texto derecho y lo inclina en vertical: las letras quedan verticales y la base baja."""
     x0, y0, x1, y1 = caja
     ancho, alto = (x1 - x0 + 1) * SOBREMUESTREO, (y1 - y0 + 1) * SOBREMUESTREO
     tam = alto * 2
     while True:
-        fuente = ImageFont.truetype(str(FUENTES / fuente_archivo), tam)
-        izq, arr, der, aba = fuente.getbbox(texto)
+        f = _fuente(fuente, tam)
+        izq, arr, der, aba = f.getbbox(texto)
         if (der - izq <= ancho and aba - arr <= alto) or tam < 8:
             break
         tam -= 2
-    capa = Image.new("RGBA", (ancho, alto), (0, 0, 0, 0))
+    caida = int(abs(pendiente) * ancho) + 1
+    capa = Image.new("RGBA", (ancho, alto + caida), (0, 0, 0, 0))
     ImageDraw.Draw(capa).text(((ancho - (der - izq)) // 2 - izq, (alto - (aba - arr)) // 2 - arr),
-                              texto, font=fuente, fill=color + (255,))
-    capa = capa.rotate(INCLINACION, resample=Image.BICUBIC).resize((x1 - x0 + 1, y1 - y0 + 1), Image.LANCZOS)
+                              texto, font=f, fill=color + (255,))
+    capa = capa.transform(capa.size, Image.AFFINE, (1, 0, 0, -pendiente, 1, 0), resample=Image.BICUBIC)
+    capa = capa.resize((x1 - x0 + 1, (alto + caida) // SOBREMUESTREO), Image.LANCZOS)
     imagen.alpha_composite(capa, (x0, y0))
 
 
-def traducir(imagen, boton):
+def traducir(imagen, boton, presionado=False):
     imagen = imagen.convert("RGBA")
     letras = _letras(imagen, boton["zona"])
     if not letras:
         return imagen
-    xs, ys = [x for x, _ in letras], [y for _, y in letras]
-    alto_letras = max(ys) - min(ys)
     _rellenar(imagen, {(x + dx, y + dy) for x, y in letras for dx in (-1, 0, 1) for dy in (-1, 0, 1)})
-    # El texto en español es más largo: se usa todo el ancho de la zona, a la altura de las letras originales.
-    zx0, _, zx1, _ = boton["zona"]
-    caja = (zx0 + MARGEN_LETRAS, min(ys), zx1 - MARGEN_LETRAS, min(ys) + alto_letras)
-    _escribir(imagen, caja, boton["texto"], boton["fuente"], (12, 12, 12))
+    t = boton["caja"]
+    ys = [y for _, y in letras]
+    dx, dy = PRESIONADO if presionado else (0, 0)
+    arriba = t["arriba"] + dy if t["arriba"] is not None else min(ys)
+    alto = t["alto"] if t["alto"] is not None else max(ys) - min(ys)
+    _escribir(imagen, (t["x0"] + dx, arriba, t["x1"] + dx, arriba + alto), boton["texto"], boton["fuente"],
+              (12, 12, 12), t["pendiente"])
     return imagen
 
 
@@ -121,6 +143,6 @@ def generar(carpeta_mod):
         for variante in (nombre, nombre + "In"):
             origen = IMAGENES / f"{variante}.png"
             if origen.exists():
-                traducir(Image.open(origen), boton).save(destino / origen.name)
+                traducir(Image.open(origen), boton, variante.endswith("In")).save(destino / origen.name)
                 hechos.append(destino / origen.name)
     return hechos

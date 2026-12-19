@@ -16,8 +16,8 @@ import reglas
 import roles
 import rutas
 
-VERSION_MOD = "1.1"
-VERSION_JUEGO = "1.0.12"
+VERSION_MOD = "1.2"
+VERSION_JUEGO = "1.1.0.13"
 CARPETA_MOD = rutas.DIST / rutas.NOMBRE_MOD
 URL_PROYECTO = "https://github.com/JonathanNavarroV/ostranauts-es"
 # El juego asigna el ID al subir el mod por primera vez (Menú principal > MODS > UPLOAD). Hay que
