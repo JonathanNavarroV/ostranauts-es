@@ -13,7 +13,7 @@
   "info": {"campos": ["strNodeLabel", "strArticleTitle", "strArticleBody"]},
   "installables": {"campos": ["strTooltip"]},
   "interaction_overrides": {"con_prefijo": {"lista": "aOverrideValues", "claves": ["strTitle", "strDesc", "strTooltip"]}},
-  "interactions": {"campos": ["strTitle", "strDesc", "strTooltip"]},
+  "interactions": {"campos": ["strTitle", "strDesc", "strTooltip"], "empaquetado": {"campo": "strSetPlotObjective", "claves": ["name", "desc"]}},
   "jobitems": {"campos": ["strFriendlyName"]},
   "ledgerdefs": {"campos": ["strDesc"]},
   "market/CoCollections": {"campos": ["strFriendlyName"]},

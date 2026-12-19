@@ -16,7 +16,7 @@ import reglas
 import roles
 import rutas
 
-VERSION_MOD = "1.0"
+VERSION_MOD = "1.1"
 VERSION_JUEGO = "1.0.12"
 CARPETA_MOD = rutas.DIST / rutas.NOMBRE_MOD
 URL_PROYECTO = "https://github.com/JonathanNavarroV/ostranauts-es"

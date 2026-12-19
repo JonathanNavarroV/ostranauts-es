@@ -15,9 +15,7 @@ for %%a in (core\XUnity.Common.dll config\AutoTranslatorConfig.ini Translation\e
 )
 
 rem BepInEx solo se quita si no quedan otros plugins (puede que lo use otro mod).
-set "OTROS=0"
-for /f %%n in ('dir /s /b /a-d "%BEPINEX%\plugins" 2^>nul ^| %SystemRoot%\System32\find.exe /c /v ""') do set "OTROS=%%n"
-if not "%OTROS%"=="0" goto :otros_plugins
+dir /s /b /a-d "%BEPINEX%\plugins" >nul 2>&1 && goto :otros_plugins
 
 if exist "%BEPINEX%" rmdir /s /q "%BEPINEX%"
 for %%a in (winhttp.dll doorstop_config.ini .doorstop_version) do (

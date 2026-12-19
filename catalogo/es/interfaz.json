@@ -2358,5 +2358,11 @@
   "REPR": "REPAR",
   "DISM": "DESMON",
   "HAUL": "LLEVAR",
-  "MINE": "MINAR"
+  "MINE": "MINAR",
+  "<b>Current:</b>": "<b>Actual:</b>",
+  "<b>Log:</b>": "<b>Registro:</b>",
+  "<b>Planned:</b>": "<b>Planificado:</b>",
+  "<b>Last Failed Work Attempts:</b>": "<b>Últimos intentos fallidos:</b>",
+  "<b>Last Active Pledge:</b>": "<b>Último compromiso activo:</b>",
+  "none": "nada"
 }

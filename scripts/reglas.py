@@ -7,6 +7,7 @@ Formato de la clave: <archivo relativo>::<strName>::<ubicación>
     por_paso     -> lista[clave_grupo]#pos  (p. ej. aValues[AllowEnglish]#2)
     clave_valor  -> lista.clave             (p. ej. dictGUIPropMap.strTitle)
     con_prefijo  -> lista|clave             (p. ej. aOverrideValues|strDesc)
+    empaquetado  -> campo|clave             (p. ej. strSetPlotObjective|desc, de "name|…|ct|…|desc|…")
 Si una clave se repite dentro del archivo (strName duplicado en el juego) se agrega ~2, ~3...
 """
 import collections
@@ -64,11 +65,31 @@ def textos_con_prefijo(entrada, regla):
             yield f"{lista}|{clave}", valor, _asignador_lista(valores, i, clave + "|")
 
 
+def textos_empaquetados(entrada, regla):
+    """Campo de texto con pares clave|valor alternados, p. ej. "name|Título|ct|CTx|desc|Detalle"."""
+    campo = regla["campo"]
+    if not _es_texto(entrada.get(campo)):
+        return
+    partes = entrada[campo].split("|")
+    for i in range(0, len(partes) - 1, 2):
+        if partes[i] in regla["claves"] and _es_texto(partes[i + 1]):
+            yield f"{campo}|{partes[i]}", partes[i + 1], _asignador_empaquetado(entrada, campo, i + 1)
+
+
+def _asignador_empaquetado(entrada, campo, indice):
+    def asignar_en_campo(nuevo):
+        partes = entrada[campo].split("|")
+        partes[indice] = nuevo
+        entrada[campo] = "|".join(partes)
+    return asignar_en_campo
+
+
 EXTRACTORES = {
     "campos": textos_por_campos,
     "por_paso": textos_por_paso,
     "clave_valor": textos_clave_valor,
     "con_prefijo": textos_con_prefijo,
+    "empaquetado": textos_empaquetados,
 }
 
 
